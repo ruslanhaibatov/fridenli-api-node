@@ -1,4 +1,4 @@
-# fridenli-api-node[readme.md](https://github.com/user-attachments/files/28825698/readme.md)
+# fridenli-api-node
 # financial-api-node
 
 Node.js + Express + PostgreSQL. Auth, wallets, transfers — raw SQL, no ORM.
